@@ -165,7 +165,7 @@
       var v = choice.dataset.consentChoice;
       setConsent(v);
     }
-    if (e.target.closest('[data-cookie-settings]')) showConsentBar();
+    if (e.target.closest('[data-cookie-settings]') || e.target.closest('[data-privacy-fab]')) showConsentBar();
     if (e.target.closest('[data-privacy-optout]')) {
       setConsent('denied');
       var note = document.querySelector('[data-privacy-optout-status]');
@@ -185,9 +185,14 @@
     if (typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: v });
     var bar = document.querySelector('[data-consent]');
     if (bar) bar.hidden = true;
+    toggleFab(true);
     // Opting out after Analytics loaded: reload so it stops loading. Opting back in: reload so it starts.
     if (v === 'denied' && !window.qlAnalyticsOff) location.reload();
     if (v === 'granted' && window.qlAnalyticsOff) location.reload();
+  }
+  function toggleFab(show) {
+    var fab = document.querySelector('[data-privacy-fab]');
+    if (fab) fab.hidden = !show;
   }
   function showConsentBar() {
     var bar = document.querySelector('[data-consent]');
@@ -199,13 +204,13 @@
       var yes = bar.querySelector('[data-consent-yes]'); if (yes) yes.textContent = "That's fine";
     }
     bar.hidden = false;
+    toggleFab(false);
   }
   function consentBar() {
     if (typeof window.gtag !== 'function') return;
     var c;
     try { c = localStorage.getItem('ql-consent'); } catch (e) {}
-    if (c) return;
-    if (navigator.globalPrivacyControl === true) return;
+    if (c || navigator.globalPrivacyControl === true) { toggleFab(true); return; }
     showConsentBar();
   }
 
