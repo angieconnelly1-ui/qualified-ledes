@@ -248,6 +248,11 @@
     if (form && form.getAttribute && form.getAttribute('name') === 'contact') {
       track('contact_submit', { page_path: location.pathname });
     }
+    // Newsletter signup (GA4 recommended event name, marked as a key event in GA4)
+    if (form && form.getAttribute && form.getAttribute('name') === 'subscribe') {
+      var reader = form.querySelector('input[type="radio"]:checked');
+      track('sign_up', { method: 'newsletter', page_path: location.pathname, reader_type: reader ? reader.value : '' });
+    }
   });
 
   renderSaves();
