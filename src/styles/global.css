@@ -381,3 +381,5 @@ fieldset.plain legend { margin-bottom: 8px; }
   .feed-tools .paper-stats:not(:has(> :not([hidden]))) { display: none; }
   .paper-bar { gap: 8px; }
 }
+
+.link-btn { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }

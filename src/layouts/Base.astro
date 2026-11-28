@@ -110,16 +110,29 @@ const ld = {
           });
           // Everywhere else: analytics on, ads storage off (this site runs no ads).
           gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
-          try {
-            var c = localStorage.getItem('ql-consent');
-            if (c === 'granted' || c === 'denied') gtag('consent', 'update', { analytics_storage: c });
-          } catch (e) {}
+          var c = null;
+          try { c = localStorage.getItem('ql-consent'); } catch (e) {}
+          // Global Privacy Control counts as an opt-out unless the visitor later says yes on this site.
+          if (c !== 'granted' && navigator.globalPrivacyControl === true) c = 'denied';
+          // European time zones wait for a yes, even when Google can't place the visitor in Europe by IP.
+          if (!c) {
+            var tz = '';
+            try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+            if (tz.indexOf('Europe/') === 0 || ['Atlantic/Reykjavik', 'Atlantic/Canary', 'Atlantic/Madeira', 'Atlantic/Azores', 'Atlantic/Faroe'].indexOf(tz) !== -1) {
+              gtag('consent', 'update', { analytics_storage: 'denied' });
+              window.qlAnalyticsOff = true;
+            }
+          }
+          if (c === 'granted' || c === 'denied') gtag('consent', 'update', { analytics_storage: c });
+          // Opted out: don't load Google Analytics at all.
+          if (c === 'denied') window.qlAnalyticsOff = true;
           gtag('js', new Date());
           gtag('config', gaId);
         </script>
         <script is:inline define:vars={{ gaId: SITE.gaId }}>
           // Load the Analytics library once the page has finished loading, so it never slows the first view.
           window.addEventListener('load', function () {
+            if (window.qlAnalyticsOff) return;
             var go = function () {
               var s = document.createElement('script');
               s.async = true;
@@ -157,7 +170,7 @@ const ld = {
 
       <footer class="site-footer">
         <span>Curated by {SITE.author} in Richmond, VA. <a href={SITE.authorUrl}>angieconnelly.com</a></span>
-        <span><a href="/for/small-business/">For small businesses</a> · <a href="/for/marketers/">For marketers</a> · <a href="/archive/">Archive</a> · <a href="/saved/">Saved</a> · <a href="/about/">About</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/privacy/">Privacy</a> · <a href="/contact/">Contact</a> · <a href="/rss.xml">RSS</a></span>
+        <span><a href="/for/small-business/">For small businesses</a> · <a href="/for/marketers/">For marketers</a> · <a href="/archive/">Archive</a> · <a href="/saved/">Saved</a> · <a href="/about/">About</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/privacy/">Privacy</a> · <a href="/contact/">Contact</a> · <a href="/rss.xml">RSS</a> · <button type="button" class="link-btn" data-cookie-settings>Cookie settings</button> · <a href="/privacy/#do-not-sell">Do Not Sell or Share My Personal Information</a></span>
       </footer>
     </div>
 
@@ -179,10 +192,10 @@ const ld = {
       })();
     </script>
     <div class="consent panel" data-consent hidden role="region" aria-label="Analytics consent">
-      <p>We use Google Analytics to see which stories help most. It sets cookies only if you say yes. <a href="/privacy/">Privacy</a></p>
+      <p data-consent-text>We use Google Analytics cookies to see which stories help most. No ads, and we don't sell or share your information. <a href="/privacy/">Privacy</a></p>
       <div style="display:flex;gap:8px">
-        <button type="button" class="btn btn-plain" data-consent-choice="denied">No thanks</button>
-        <button type="button" class="btn btn-ink" data-consent-choice="granted">That's fine</button>
+        <button type="button" class="btn btn-plain" data-consent-choice="denied" data-consent-no>Opt out</button>
+        <button type="button" class="btn btn-ink" data-consent-choice="granted" data-consent-yes>Got it</button>
       </div>
     </div>
     <script is:inline defer src="/reader.js"></script>

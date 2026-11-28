@@ -163,25 +163,50 @@
     var choice = e.target.closest('[data-consent-choice]');
     if (choice) {
       var v = choice.dataset.consentChoice;
-      try { localStorage.setItem('ql-consent', v); } catch (err) {}
-      if (typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: v });
-      var bar = document.querySelector('[data-consent]');
-      if (bar) bar.hidden = true;
+      setConsent(v);
+    }
+    if (e.target.closest('[data-cookie-settings]')) showConsentBar();
+    if (e.target.closest('[data-privacy-optout]')) {
+      setConsent('denied');
+      var note = document.querySelector('[data-privacy-optout-status]');
+      if (note) note.textContent = 'Done. Analytics is off for this browser.';
     }
   });
 
-  // ----- Consent bar: only where analytics start off (Europe), only if GA is on -----
+  // ----- Consent bar: shown on the first visit everywhere. European time zones
+  // get an opt-in (analytics off until yes); everyone else gets a notice with an opt-out.
+  function isOptInVisitor() {
+    var tz = '';
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { return true; }
+    return tz.indexOf('Europe/') === 0 || ['Atlantic/Reykjavik', 'Atlantic/Canary', 'Atlantic/Madeira', 'Atlantic/Azores', 'Atlantic/Faroe'].indexOf(tz) !== -1;
+  }
+  function setConsent(v) {
+    try { localStorage.setItem('ql-consent', v); } catch (err) {}
+    if (typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: v });
+    var bar = document.querySelector('[data-consent]');
+    if (bar) bar.hidden = true;
+    // Opting out after Analytics loaded: reload so it stops loading. Opting back in: reload so it starts.
+    if (v === 'denied' && !window.qlAnalyticsOff) location.reload();
+    if (v === 'granted' && window.qlAnalyticsOff) location.reload();
+  }
+  function showConsentBar() {
+    var bar = document.querySelector('[data-consent]');
+    if (!bar) return;
+    if (isOptInVisitor()) {
+      var text = bar.querySelector('[data-consent-text]');
+      if (text) text.innerHTML = 'We\'d like to use Google Analytics cookies to see which stories help most. They stay off unless you say yes. No ads, and we don\'t sell or share your information. <a href="/privacy/">Privacy</a>';
+      var no = bar.querySelector('[data-consent-no]'); if (no) no.textContent = 'No thanks';
+      var yes = bar.querySelector('[data-consent-yes]'); if (yes) yes.textContent = "That's fine";
+    }
+    bar.hidden = false;
+  }
   function consentBar() {
     if (typeof window.gtag !== 'function') return;
     var c;
     try { c = localStorage.getItem('ql-consent'); } catch (e) {}
     if (c) return;
-    var tz = '';
-    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-    if (tz.indexOf('Europe/') === 0 || tz === 'Atlantic/Reykjavik') {
-      var bar = document.querySelector('[data-consent]');
-      if (bar) bar.hidden = false;
-    }
+    if (navigator.globalPrivacyControl === true) return;
+    showConsentBar();
   }
 
   // ----- Article read: 75% of a story, guide or roundup, once per page view -----
