@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-29",
+  "heat": "cold",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Google's AI checkout terms now name the UK, Canada and Australia",
+  "dek": "Google's Merchant Center terms of service for checkout through its Universal Commerce Protocol now cover the US, Canada, Australia and the United Kingdom, where the title used to say US only, PPC Land reported on November 29. A monitoring tool flagged the change on November 21. Other Google pages still disagree: the onboarding page says Canada and Australia follow next year, and the developer overview says checkout applies only to products sold in the US.",
+  "why": "This checkout lets shoppers buy inside Google's AI results with Google Pay while the retailer stays the seller of record, which matters to small retailers selling outside the US. Google says it is available only to select merchants for now, and with its own pages in conflict, the terms update shows direction more than a launch date.",
+  "doThis": "If you sell in Canada, Australia or the UK, keep your Merchant Center product data complete and accurate now, including prices and shipping, and recheck Google's checkout help pages in January for a confirmed date in your country.",
+  "source": "PPC Land",
+  "url": "https://ppc.land/google-adds-the-uk-canada-and-australia-to-its-ai-checkout-terms/"
+}
