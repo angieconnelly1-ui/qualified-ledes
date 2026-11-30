@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "heat": "hot",
+  "topic": "ads",
+  "audience": "both",
+  "headline": "Buyers sent by ChatGPT may be showing up as branded search",
+  "dek": "A Nov 27 Search Engine Journal analysis of the IAB's AI-Era Attribution Blueprint says sales influenced by AI assistants are sometimes reported as search or direct traffic. It cites Similarweb data showing people who got a brand recommendation from ChatGPT were 2.5 times as likely to visit that brand's site within seven days, with most of those visits arriving through search. The study was small: US desktop only, ChatGPT only, six brands.",
+  "why": "If an AI assistant did the convincing and a branded search ad caught the click, paid search gets the credit. Google's lift studies need at least 1,000 observed conversions, which rules out most small advertisers, so asking customers is the practical way to see it.",
+  "doThis": "Add ChatGPT, Google AI Mode, Gemini, Copilot and Claude as answers in your \"How did you hear about us\" field, then compare the monthly count with your branded search conversions.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/paid-search-has-an-ai-blind-spot-iab-blueprint-says-a-claim-is-not-credit/597307/",
+  "featured": false
+}

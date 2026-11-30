@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "heat": "warm",
+  "topic": "ads",
+  "audience": "trade",
+  "headline": "Google's Promotion Mode now works on Standard Shopping campaigns",
+  "dek": "Google's English help page for Promotion Mode, an open beta, now lists standard Shopping campaigns as eligible, as Search Engine Journal reported Nov 27. The feature lowers a campaign's target ROAS by 5% to 90% and can add extra daily budget for a 3 to 14 day sale, then returns settings to normal. It launched June 15 for Search and Performance Max only, and other language versions of the help page still list only those two.",
+  "why": "Small shops running Shopping can push harder during a short sale and skip the risky step of resetting bids by hand afterward. It only works with campaign-level target ROAS, with no shared budgets, portfolio strategies or past experiments on the campaign.",
+  "doThis": "If you sell through Shopping on target ROAS, check whether Promotion Mode shows up in your account now, and set it up at least 48 hours before your next 3 to 14 day sale.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/google-adds-shopping-campaigns-to-promotion-mode-eligibility/599279/",
+  "featured": false
+}

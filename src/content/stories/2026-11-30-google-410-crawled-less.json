@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "heat": "cold",
+  "topic": "web",
+  "audience": "trade",
+  "headline": "Google says a 410 gets a deleted page crawled less than a 404",
+  "dek": "Google moved its 404 guidance from the Search Console Help Center to Search Central on Nov 27 and added that returning a 410 for a removed page generally leads to less frequent crawling. For indexing, Google still treats 404 and 410 the same. The guide says not to block removed URLs in robots.txt and to take them out of sitemaps, and it does not say how much less a 410 gets crawled.",
+  "why": "Every site rebuild leaves dead URLs behind. The cleanup steps here are small, and either status code is fine for keeping old pages out of search.",
+  "doThis": "Next time you delete pages, pull them from your sitemap, redirect any that have a clear replacement, and let the rest return a 404 or 410 without a robots.txt block.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/google-404-guide-410-crawl-frequency/599287/",
+  "featured": false
+}
