@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Google explains how AI Overviews choose and check their sources",
+  "dek": "On Nov 24, Google published a Search Central page called \"Attribution and factuality in Search generative AI features.\" It says AI Overviews and AI Mode pull sources from its index and from related searches it runs in the background (query fan-out), then check claims against top web results, data feeds and the Knowledge Graph before showing an answer. Sensitive topics face a higher bar, and Google may show no AI answer at all when a query lacks reliable consensus.",
+  "why": "This is the closest thing to an official checklist for showing up in AI answers. The page-level advice is plain: be indexed with snippets allowed, show clear sourcing and an About or author page, keep facts current, and avoid changing a page's date unless the content substantially changed.",
+  "doThis": "Pick your five most important pages and confirm none carries a nosnippet tag or a tiny max-snippet limit, then note this month's numbers in Search Console's Generative AI performance report so you have a baseline to compare in 30 days.",
+  "source": "Relevant Audience",
+  "url": "https://www.relevantaudience.com/geo/google-ai-overviews-link-selection-generative-ai-controls/",
+  "featured": true
+}
