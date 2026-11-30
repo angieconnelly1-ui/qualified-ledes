@@ -1,0 +1,16 @@
+{
+  "number": 2,
+  "date": "2026-11-30",
+  "title": "Google ends its November core update and announces December's",
+  "intro": "Google's November core update finished rolling out on Nov 24 after 14 days, and that same morning Google said a December core update is coming, with no start date yet. Two broad updates this close together will make it hard to say which one moved your traffic, so write down the dates now. On the local side, Business Profile owners can now turn off old booking links, and some local packs are showing \"No reviews\" for businesses that have them, which looks like a bug on Google's side (Google had not commented when it was spotted). Nonprofits heading into GivingTuesday on Dec 1 should read the Chronicle of Philanthropy's finding that small donors are stretched while major donors hold steady, and advertisers get a look at Pageburst, a Google Ads crawler that ignores robots.txt, plus new reach and frequency reporting in ChatGPT Ads.",
+  "picks": [
+    "2026-11-24-google-december-core-update-preannounced",
+    "2026-11-25-gbp-booking-link-controls",
+    "2026-11-25-givingtuesday-donor-split",
+    "2026-11-26-google-pageburst-ads-crawler",
+    "2026-11-26-local-pack-no-reviews-bug",
+    "2026-11-25-google-ai-cites-youtube-chatgpt-reddit",
+    "2026-11-26-chatgpt-ads-reach-frequency"
+  ],
+  "draft": true
+}
