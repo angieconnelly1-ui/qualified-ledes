@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-01",
+  "heat": "cold",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Search Console may soon show clicks from Google's AI answers",
+  "dek": "Under the UK Competition and Markets Authority's conduct requirements, Google has until Dec 3 to give publishers engagement data for its AI search features, and the CMA's guidance names impressions, clicks and click-through rate, with Search Console as an example platform. Barry Schwartz of Search Engine Roundtable, citing an unnamed source, expects click data in Search Console's Generative AI report soon. Google has not announced it, and the report shows impressions, pages, countries, devices and dates today.",
+  "why": "If clicks arrive, small businesses could see for the first time whether AI Overviews and AI Mode send visits, though it is not yet known whether the data will be UK-only.",
+  "doThis": "Export your Search Console Generative AI report this week so you have a baseline of AI impressions to compare against when click data appears.",
+  "source": "PPC Land",
+  "url": "https://ppc.land/google-faces-a-december-3-uk-deadline-to-share-clicks-from-its-ai-answers/",
+  "featured": false
+}
