@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "heat": "cold",
+  "topic": "ads",
+  "audience": "trade",
+  "headline": "Some Google ads now carry an \"Ad created or edited with AI\" label",
+  "dek": "Search Engine Roundtable reported on Dec 2 that Google Ads is showing a new AI label format, first spotted in a screenshot Govind Singh shared on X. The wording reads \"AI Disclosure: Ad created or edited with AI.\" Google's existing help page on the Ads AI label says advertisers mark assets as AI generated or edited, and the disclosure appears in the ad details in My Ad Center across Search, YouTube and Discover.",
+  "why": "The report describes a change to the label's format, with no new policy on when it applies. How often searchers will see the new wording is unclear from one screenshot, so treat this as an early sighting.",
+  "doThis": "If you run AI-generated images or copy in Google Ads, open your asset library and check which assets are marked as AI generated or edited, so the label matches what you would be comfortable with a customer reading.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html"
+}

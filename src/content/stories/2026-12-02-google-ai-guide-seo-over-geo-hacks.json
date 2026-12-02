@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Google folds its AI features docs into one guide that puts SEO basics first",
+  "dek": "On Dec 2, Google removed its separate AI features documentation page and redirected it to the AI optimization guide in Search Central. The guide gained a section on controlling how content appears in generative AI features, plus Search Console tips such as checking high-CTR pages, comparing steadily trafficked pages and using the Insights report's query groups. A reworded line tells site owners to prioritize SEO over \"AEO/GEO hacks,\" and the guide has said tactics like content chunking and llms.txt files are not needed for Google Search.",
+  "why": "Anyone pitching a separate GEO package for Google now has to explain what it adds beyond Google's own guide. The AI answer controls also sit on one page now, so they are easier to check.",
+  "doThis": "Before you pay for an AI search add-on, ask the vendor which deliverables go beyond the basics in Google's AI optimization guide, and read the guide's section on controlling how your content appears in AI features.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-search-consolidated-ai-documentation-42667.html"
+}
