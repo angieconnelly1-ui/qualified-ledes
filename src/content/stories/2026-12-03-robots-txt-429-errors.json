@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-03",
+  "heat": "warm",
+  "topic": "web",
+  "audience": "both",
+  "headline": "Google now says a 429 on your robots.txt can slow crawling like a server error",
+  "dek": "Google has revised its robots.txt specification page, Search Engine Roundtable reported on Dec 3. The error section now groups 429 (too many requests) with 5xx server errors, and says a DNS or network failure generally pauses crawling until it is fixed, with no fallback to a cached copy. Google says its crawler behavior has not changed and the edit only brings the document in line with what Googlebot already does.",
+  "why": "Rate limiting and bot protection from a host or CDN can answer Googlebot's robots.txt request with a 429 without anyone noticing. Google's wording suggests that can hold back crawling of the whole site, though it gives no figures for how much.",
+  "doThis": "Open the robots.txt report in Search Console (Settings, then robots.txt) and confirm recent fetches show success. If you see errors, ask your host or CDN to stop rate limiting Googlebot on that one file.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/googlebot-interprets-robots-txt-specifications-42670.html",
+  "featured": false
+}
