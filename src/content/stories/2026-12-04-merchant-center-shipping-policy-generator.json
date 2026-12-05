@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-04",
+  "heat": "warm",
+  "topic": "ads",
+  "audience": "main",
+  "headline": "Google Merchant Center can now draft your shipping policy",
+  "dek": "Merchant Center has a new option to generate a shipping policy, spotted by Menachem Ani and reported by Search Engine Roundtable on Dec 4. It appears to use AI, asks a few questions starting with shipping details for one country, and shows a preview, and you can still upload your own policy instead. Google has not announced it, so it is unclear how widely it is available.",
+  "why": "Shipping costs and delivery times show up in Google's free and paid product listings, so a missing or vague policy works against you there. This gives store owners who never wrote one a quicker starting point.",
+  "doThis": "If you sell products on Google, open Shipping and returns in Merchant Center, look for the generate option, and check any draft against your website's shipping page before you save it.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html"
+}
