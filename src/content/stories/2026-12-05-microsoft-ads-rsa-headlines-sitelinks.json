@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-05",
+  "heat": "warm",
+  "topic": "ads",
+  "audience": "trade",
+  "headline": "Microsoft Ads can now turn unused ad headlines into sitelinks",
+  "dek": "Microsoft Advertising can now show responsive search ad headlines that didn't make it into the ad as sitelinks, linking to the ad's final URL, according to a Dec 3 report by Adriaan Dekker based on a find by Hana Kobzova. Pinned headlines are left out. A new Serving Placement breakdown in the Asset Performance report separates headline results from sitelink results. The report doesn't say whether advertisers can turn it off.",
+  "why": "A headline written to sit next to other headlines may read oddly, or promise the wrong page, when it shows up alone as a sitelink.",
+  "doThis": "Read every unpinned headline in your Microsoft Ads RSAs as if it were a standalone link to the final URL, and rewrite any that only make sense in context.",
+  "source": "Adriaan Dekker",
+  "url": "https://adriaan-dekker.nl/microsoft-ads-can-now-show-unused-rsa-headlines-as-sitelinks/"
+}

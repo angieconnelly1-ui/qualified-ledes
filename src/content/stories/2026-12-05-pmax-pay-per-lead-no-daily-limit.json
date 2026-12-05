@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-05",
+  "heat": "warm",
+  "topic": "ads",
+  "audience": "both",
+  "headline": "Performance Max campaigns paying per lead have no daily spending limit",
+  "dek": "Google's spending limits help page says Performance Max campaigns with pay-per-lead goals have no daily spending limit, only a monthly one. That monthly limit is your average daily budget times 30.4, so a $10 daily budget can spend up to $304 in a month. Most other campaigns can spend up to twice the daily budget on a given day.",
+  "why": "A small account on pay-per-lead can see a single day spend far more than its daily budget, which looks like a mistake on a bank statement even when it stays within Google's rules.",
+  "doThis": "If you have a Performance Max campaign paying per lead, multiply its daily budget by 30.4, write that number down as your real monthly ceiling, and check spend every few days for the first month.",
+  "source": "Google Ads Help",
+  "url": "https://support.google.com/google-ads/answer/10486637?hl=en"
+}
