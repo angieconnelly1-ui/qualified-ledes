@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-04",
+  "heat": "hot",
+  "topic": "privacy",
+  "audience": "both",
+  "headline": "From Feb 1, Google Ads can use European visitor IPs from your Analytics",
+  "dek": "Google Analytics emailed account holders on Dec 2 that, starting Feb 1, 2027, IP addresses collected by the Analytics tag and Firebase SDK from visitors in the EEA, UK and Switzerland can be used by linked Google Ads accounts for ads measurement and personalization. The email describes no new toggle, and it says advertisers must disclose this use and get legally valid consent where required. It does not say whether IPs from visitors who decline consent will still reach Google Ads.",
+  "why": "Any small business or nonprofit with linked Analytics and Ads accounts and some European traffic is affected, even if Europe is a small slice of its visitors. A consent banner written before this change probably does not describe it.",
+  "doThis": "If your GA4 property is linked to Google Ads and you get visitors from Europe or the UK, update your consent banner and privacy page before Feb 1 to mention IP-based ads measurement, and confirm the banner passes choices to Google through Consent Mode.",
+  "source": "PPC Land",
+  "url": "https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/",
+  "featured": true
+}
