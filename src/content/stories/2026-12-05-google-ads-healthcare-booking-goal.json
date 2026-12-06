@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-05",
+  "heat": "hot",
+  "topic": "ads",
+  "audience": "both",
+  "headline": "Google Ads says healthcare campaigns can't use booking links or the Book Appointment goal",
+  "dek": "Google's help page for the Book Appointment conversion goal now carries a healthcare restriction: no appointment booking links or booking goals for healthcare campaigns. The page says the option may still show up in a healthcare account, but advertisers shouldn't select it. PPC Land reported the rule on Nov 29 and found no launch date and no definition of a healthcare campaign.",
+  "why": "Clinics and practices that switched on booking buttons or the booking goal may be running something Google says they shouldn't use. Since Google hasn't defined healthcare, dentists, therapists and similar offices can't be sure where they fall.",
+  "doThis": "If you run ads for any kind of health practice, open your conversion goals this week, check whether Book Appointment is selected, and switch bidding to a goal you track yourself, such as calls or a form confirmation page.",
+  "source": "Google Ads Help",
+  "url": "https://support.google.com/google-ads/answer/17199940?hl=en",
+  "featured": true
+}
