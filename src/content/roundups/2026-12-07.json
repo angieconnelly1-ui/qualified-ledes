@@ -1,0 +1,17 @@
+{
+  "number": 3,
+  "date": "2026-12-07",
+  "title": "Google Ads gets European visitor IPs from your Analytics on Feb 1",
+  "intro": "Google Analytics emailed account holders on Dec 2 that, starting Feb 1, linked Google Ads accounts can use IP addresses collected from visitors in the EEA, UK and Switzerland, and the email does not say what happens to visitors who decline consent. Several other Google rule changes surfaced the same quiet way this week, through help pages and advertiser notices: healthcare campaigns may not use booking links or the Book Appointment goal, exact and phrase match keywords can now show ads in AI answers on clearly commercial searches, and Shopping ads in Italy pause on Dec 16 with no end date. On measurement, a small Similarweb study (six brands, desktop only) suggests buyers who get a ChatGPT recommendation often arrive later through branded search, and Google published its own explanation of how AI Overviews choose and check their sources.",
+  "picks": [
+    "2026-12-04-google-analytics-eu-ip-google-ads",
+    "2026-12-05-google-ads-healthcare-booking-goal",
+    "2026-12-04-google-shopping-ads-italy-dec-16",
+    "2026-11-30-ai-assistants-how-did-you-hear",
+    "2026-11-30-google-ai-answers-source-guide",
+    "2026-12-04-exact-phrase-match-ai-answers",
+    "2026-12-04-merchant-center-shipping-policy-generator",
+    "2026-11-30-google-410-crawled-less"
+  ],
+  "draft": true
+}
