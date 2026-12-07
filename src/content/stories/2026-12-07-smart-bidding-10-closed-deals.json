@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-07",
+  "heat": "warm",
+  "topic": "b2b",
+  "audience": "both",
+  "headline": "Google's advice for lead-gen accounts that close only a few deals a month",
+  "dek": "In the Dec 2 edition of Google's Ads Decoded newsletter, Ads Liaison Ginny Marvin described a B2B account closing about 10 deals a month on a 45-day sales cycle. She suggested bidding on an earlier step such as booked consultations, with closed deals imported as secondary conversions, which Google says need no minimum volume. She cautioned against making form fills and consultations both primary in one campaign, and Google typically recommends at least 15 conversions in 30 days for the action you bid on.",
+  "why": "MSPs, IT firms and professional services with long sales cycles often bid on raw form fills, which teaches Smart Bidding to find more of the cheapest leads.",
+  "doThis": "In one campaign, set booked consultations as the primary conversion, move form fills to secondary, and plan an import of closed deals from your CRM so Google can see which leads became customers.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/"
+}

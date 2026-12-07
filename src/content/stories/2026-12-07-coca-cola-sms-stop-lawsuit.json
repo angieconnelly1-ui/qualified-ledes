@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-07",
+  "heat": "hot",
+  "topic": "privacy",
+  "audience": "both",
+  "headline": "Coca-Cola sued over texts sent after a customer replied STOP nine times",
+  "dek": "A proposed class action filed Dec 4 in federal court in Manhattan alleges a consumer replied STOP to Coca-Cola marketing texts nine times between February and November 2026, got a \"Sorry to see you go\" confirmation each time, and received 10 more texts through Nov 20. The suit cites the Telephone Consumer Protection Act and seeks $500 per message, or $1,500 if the violations were willful. These are allegations, Coca-Cola had not responded as of Dec 5, and a July ruling in the Seventh Circuit held that a text is not a call under the provision the suit relies on, though a New York federal court has gone the other way.",
+  "why": "If your texts go out through more than one tool, an opt-out recorded in one may never reach the list another one sends from, and damages under this law are counted per message.",
+  "doThis": "Text STOP to your own SMS program from a spare phone, then wait through your next scheduled campaign to confirm nothing else arrives from any tool, including holiday promos set up separately.",
+  "source": "PPC Land",
+  "url": "https://ppc.land/coca-cola-faces-class-action-over-10-texts-sent-after-a-confirmed-opt-out/",
+  "featured": true
+}
