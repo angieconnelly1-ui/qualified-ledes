@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-07",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Google's AI answers sent more clicks to blog posts and fewer to homepages in a 143-site study",
+  "dek": "Siege Media compared each site's click rate from AI Overviews and AI Mode with its regular search click rate on the same pages across 143 client and partner sites, mostly September through November 2026. At the median site, blog posts and guides earned 1.4 times their regular click rate from AI features, while homepages earned 0.33 times. Overall, 43% of sites had a higher AI click rate, according to Search Engine Journal's Dec 7 report. Siege sells AI search services, page types were sorted by URL path, and the study does not account for Google's Nov 9 to 11 logging error.",
+  "why": "A small site's guides may be picking up clicks from AI answers while its homepage loses them, which a site-wide total would hide.",
+  "doThis": "In Search Console, compare the AI click rate and the regular click rate for your homepage and your three most visited guides over the last 60 days, and note which pages gain from AI features.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/"
+}
