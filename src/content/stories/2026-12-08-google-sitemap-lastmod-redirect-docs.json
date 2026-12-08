@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-08",
+  "heat": "warm",
+  "topic": "web",
+  "audience": "trade",
+  "headline": "Google clarifies sitemap dates and redirects to blocked pages",
+  "dek": "On Dec 7, Google moved guidance from its 2006 blog posts into four Search help documents. A sitemap lastmod value that includes a time must also include a time zone offset, or Google treats the date as invalid, and a URL that redirects to a page blocked by robots.txt is itself considered blocked. The multilingual guide now says Google considers both accented and unaccented spellings, based on the searcher's language settings.",
+  "why": "Small sites usually rely on a platform or plugin to write the sitemap, so a bad lastmod format or a redirect into a blocked login or staging page can go unnoticed for months.",
+  "doThis": "Open your sitemap.xml, check that any lastmod with a time ends in an offset such as +00:00, and run URL Inspection on any public page that redirects to confirm the destination is not blocked.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-updates-seo-docs-42696.html"
+}

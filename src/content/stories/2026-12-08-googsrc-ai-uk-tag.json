@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-08",
+  "heat": "hot",
+  "topic": "privacy",
+  "audience": "both",
+  "headline": "Google now tags UK clicks from its AI answers with googsrc=ai-uk",
+  "dek": "Google updated its Search Central traffic guide on Dec 1 to say it adds googsrc=ai-uk to links UK users click in AI Overviews, AI Mode and generative AI features in Discover. Ad clicks are not tagged, and Google says the parameter doesn't affect crawling, indexing or ranking. PPC Land ties the change to UK competition rules from the CMA whose main obligations start Dec 3.",
+  "why": "Businesses selling to UK customers can now separate visits from Google's AI answers in their own analytics, but only if redirects and analytics settings keep the parameter on the URL.",
+  "doThis": "If you get UK traffic, add a GA4 segment or exploration for landing pages containing googsrc=ai-uk, then click through one of your redirected URLs with the parameter added and confirm it survives to the final page.",
+  "source": "PPC Land",
+  "url": "https://ppc.land/google-tags-uk-clicks-from-its-ai-answers-two-days-before-a-cma-deadline/",
+  "featured": true
+}
