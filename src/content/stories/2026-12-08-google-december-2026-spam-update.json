@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-08",
+  "heat": "cold",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Google's December 2026 spam update started rolling out today",
+  "dek": "Google released its December 2026 spam update at about 3:29 am Eastern on Dec 8 and says it applies globally and to all languages. Google's status dashboard says the rollout may take up to a week, though Search Engine Roundtable reports that Google's LinkedIn post said up to two weeks. Google announced no policy changes, and the update does not target link spam.",
+  "why": "Search Engine Roundtable had expected a December core update, so this one arrived with no warning. If organic traffic moves over the next week or two, this update is the first thing to check, and recovery after a spam update can take months.",
+  "doThis": "Add a Dec 8 annotation in your analytics, then wait until Google marks the rollout complete before comparing Search Console clicks to the week before and changing anything on your site.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-december-2026-spam-update-42709.html"
+}
