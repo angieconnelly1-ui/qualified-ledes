@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-10",
+  "heat": "cold",
+  "topic": "privacy",
+  "audience": "both",
+  "headline": "EU court backs the ban on Meta using contract or legitimate interest for ad targeting",
+  "dek": "On Dec 9 the EU General Court dismissed Meta's challenge to a 2023 urgent decision by the European Data Protection Board (case T-8/24). The decision bars Meta from relying on contract or legitimate interests to process Facebook and Instagram data for behavioral ads across the EEA, which leaves consent as the route. Meta can still appeal to the Court of Justice on points of law.",
+  "why": "The ban has applied since November 2023, so ads bought in Europe work the same way today. The ruling makes it more likely that consent stays the basis for EU targeting, which means audiences built on interest data depend on how many users say yes.",
+  "doThis": "If you run Meta ads to EU or EEA audiences, set up one broad-audience ad set next to your interest-targeted one and compare cost per result over a month.",
+  "source": "PPC Land",
+  "url": "https://ppc.land/meta-loses-eu-court-fight-over-2023-ban-on-behavioural-advertising-data/"
+}
