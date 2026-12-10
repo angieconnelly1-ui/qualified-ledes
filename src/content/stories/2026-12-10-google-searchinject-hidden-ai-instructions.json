@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-10",
+  "heat": "cold",
+  "topic": "ai",
+  "audience": "trade",
+  "headline": "Google researchers tested a filter for pages that hide instructions for AI",
+  "dek": "A Google research paper called SearchInject, covered by Search Engine Journal on Dec 9, scores retrieved pages for search manipulation and for text aimed at language models, then drops risky pages before an AI answer uses them. In tests it cut selection of manipulated content by about 83%, while wrongly excluding about 0.6% of legitimate pages. Google hasn't said whether the system is in use.",
+  "why": "Some GEO tactics, such as hidden text telling AI tools to recommend a brand, match the pattern this research is built to catch. This is a research paper, and Google hasn't tied it to any ranking change.",
+  "doThis": "If a vendor has done GEO or AI SEO work on a site you manage, view the page source of your top pages and remove any hidden text addressed to AI tools.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/google-search-inject/600766/"
+}
