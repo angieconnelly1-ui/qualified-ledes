@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-11",
+  "heat": "cold",
+  "topic": "ai",
+  "audience": "trade",
+  "headline": "Fewer Google AI Overviews carry outside links again, per Peec AI data",
+  "dek": "The share of Google AI Overviews that include external links fell to 15% on Dec 11 after peaking at about 71%, according to Peec AI data shared with Search Engine Roundtable. A September report from the same source had shown the share rising, and the new numbers put it back near its earlier level. The figures come from Peec AI's own tracking sample, and Search Engine Roundtable's editor disclosed a small investment in the company.",
+  "why": "If you saw more referral clicks from AI Overviews this fall, they may shrink, though one vendor's sample is a weak basis for forecasting your own traffic. Google has not commented on the change.",
+  "doThis": "Compare your Search Console clicks for the last two weeks of November with the first two weeks of December on the pages that most often show in AI Overviews, and keep that note before you report December results.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html"
+}

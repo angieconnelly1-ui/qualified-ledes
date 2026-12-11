@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-11",
+  "heat": "warm",
+  "topic": "ads",
+  "audience": "trade",
+  "headline": "Google Ads Search Insights now splits AI Max results by feature",
+  "dek": "Google Ads added a breakdown under the Google AI row in Search insights that separates performance for AI Max's search term matching, text customization and final URL expansion, plus each pair of the three, Search Engine Land reported on Dec 11. Each row shows clicks, cost, conversions, conversion value and ROAS among other metrics. The change was spotted by paid search specialist Arpan Banerjee on LinkedIn, and Google has not published an announcement.",
+  "why": "Until now it was hard to tell whether AI Max was earning its spend through new queries or through rewritten ads and landing pages, which is the question most small accounts need answered before keeping it on. The report shows correlation only, so it cannot prove a feature added sales you would not have gotten anyway.",
+  "doThis": "If you have AI Max on any campaign, open Insights and reports, then Search insights, expand the Google AI row and look for a feature with spend but no conversions over the last 30 days.",
+  "source": "Search Engine Land",
+  "url": "https://searchengineland.com/google-ads-adds-ai-feature-performance-breakdowns-to-search-insights-504222"
+}
