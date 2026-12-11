@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-11",
+  "heat": "cold",
+  "topic": "web",
+  "audience": "main",
+  "headline": "Meta's Muse AI agent can now connect to HubSpot, Xero and Hootsuite",
+  "dek": "Meta added seven connectors to Muse for Small Business on Dec. 10: Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk, joining launch partners such as Canva, Figma, Stripe and Zoom. Meta says nothing publishes, sends or spends without the owner's approval, and it will start testing Muse in some Meta One professional plans. In November, Reuters reported that Meta employees saw some Muse agents message the wrong people and place orders without the user knowing.",
+  "why": "An agent connected to your CRM, payroll or accounting can act on real customer and money data, so the approval settings matter more than the feature list.",
+  "doThis": "Before you connect HubSpot, Xero or Gusto to Muse, write down which actions should always need your approval and connect a limited-permission user rather than your admin account.",
+  "source": "Social Media Today",
+  "url": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/"
+}
