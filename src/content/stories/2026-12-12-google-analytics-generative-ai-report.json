@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-12",
+  "heat": "hot",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Google Analytics adds a report for clicks from AI Overviews and AI Mode",
+  "dek": "Google Analytics now has a Generative AI report under Reports > Search Console, according to Google's release notes as reported by Search Engine Roundtable on Dec 10 and Search Engine Journal on Dec 11. It shows impressions, clicks and click-through rate from AI Overviews and AI Mode by page, country and device, with data back to May 18, 2026. It needs a linked Search Console property, and the AI numbers sit apart from sessions and key events.",
+  "why": "Until now, AI answer clicks lived only in Search Console, so many small business reports left them out. Having them in Analytics next to the pages they land on makes them easier to report, though Search Engine Roundtable could not see the report yet and it may still be rolling out.",
+  "doThis": "In Google Analytics, open Library, publish the Search Console collection if it is unpublished, and look for the Generative AI report. If Search Console is not linked yet, link it now; you need Editor access in Analytics and a verified Search Console property.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
+  "featured": true
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-12",
+  "heat": "cold",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Google rankings are swinging before the December core update starts",
+  "dek": "Search Engine Roundtable reported Dec 11 that many rank tracking tools, including Semrush, Mozcast and Sistrix, showed heavy volatility between Dec 8 and Dec 11. Google's December spam update ran Dec 8 to 9, and the December core update Google preannounced had not started. As of Dec 11, Google had posted nothing about the core update, so the cause of the swings is unconfirmed.",
+  "why": "A traffic drop this week has no confirmed cause yet. Guessing wrong can send you rewriting pages that were fine, especially with a core update still to come before the end of the year.",
+  "doThis": "If your Search Console clicks moved this week, mark Dec 8 to 11 in your report and hold off on major page rewrites until Google starts and finishes the December core update. Check Google's Search Status Dashboard before you decide.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html"
+}
