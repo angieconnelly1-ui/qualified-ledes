@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-13",
+  "heat": "cold",
+  "topic": "ads",
+  "audience": "trade",
+  "headline": "Microsoft Ads now reports offline conversions within 2 hours",
+  "dek": "Microsoft Advertising updated its data freshness help page so offline conversions now refresh every 2 hours, the same as UET website conversions, PPC News Feed reported Dec 12. Offline conversions used to take up to 5 hours to show. App install conversions still update on the 5-hour cycle.",
+  "why": "Lead-gen accounts that import closed deals or qualified leads from a CRM will see those results in reports sooner, which makes same-day checks on an import less of a guessing game.",
+  "doThis": "If you upload offline conversions to Microsoft Ads, check your next import about 2 hours later instead of waiting until the next day, and fix any rejected rows while the upload is still fresh.",
+  "source": "PPC News Feed",
+  "url": "https://ppcnewsfeed.com/ppc-news/2026-12/microsoft-offline-conversions-now-show-up-within-2-hours/"
+}
