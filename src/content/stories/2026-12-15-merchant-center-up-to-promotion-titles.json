@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-15",
+  "heat": "hot",
+  "topic": "ads",
+  "audience": "both",
+  "headline": "'Up to 50% off' can get your Google promotion rejected",
+  "dek": "Google's Merchant Center promotions policy says titles that state only a ceiling, such as \"Up to 50% off,\" are generally not permitted for standard promotions unless submitted as an eligible sitewide event. A range has to show the minimum discount, as in \"10%-50% off.\" JXT Group, an ads agency, reports that Google updated a related help page with the same rule around Dec 10.",
+  "why": "\"Up to\" is common wording for year-end and January sales. A shop that copies last year's promotion title could have the offer rejected while the sale is running.",
+  "doThis": "Open your live and scheduled promotions in Merchant Center and rewrite any \"Up to\" title with the lowest discount included, such as \"10%-50% off.\" While you're there, confirm that any free shipping offer running alone has a redemption code, which the policy generally requires.",
+  "source": "Google Merchant Center Help",
+  "url": "https://support.google.com/merchants/answer/2877565"
+}
