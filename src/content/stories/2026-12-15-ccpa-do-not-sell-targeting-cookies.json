@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-15",
+  "heat": "warm",
+  "topic": "privacy",
+  "audience": "both",
+  "headline": "Half of sites that say they don't sell data still set ad cookies, study finds",
+  "dek": "UC Santa Cruz researchers checked 998 websites against California's privacy law. Among covered sites that say they don't sell personal information, 51% set third-party targeting cookies on a visitor's first interaction, the university reported Dec 14. Among sites claiming to honor Global Privacy Control, a browser opt-out signal, 39% showed no drop in those cookies when it was on. The paper says the measurements date from mid-2025.",
+  "why": "The researchers say these gaps are \"not outright evidence of CCPA violations.\" They do show how easily an outsider can compare your privacy policy with what your site loads, and a template policy may not mention the ad pixels you added later.",
+  "doThis": "Open your site in a fresh browser profile with Global Privacy Control turned on (Firefox and Brave both support it). List the advertising cookies that load before you click anything, then compare that list with your privacy policy. Take any mismatch to whoever manages your tags, and to a lawyer if you're unsure whether the law covers you.",
+  "source": "UC Santa Cruz",
+  "url": "https://news.ucsc.edu/2026/12/ccpa-cookie-tracking"
+}

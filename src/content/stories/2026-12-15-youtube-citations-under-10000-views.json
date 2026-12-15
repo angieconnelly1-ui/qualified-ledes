@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-15",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Most YouTube videos cited by Google's AI have under 10,000 views",
+  "dek": "Nearly 70% of the long-form YouTube videos cited in AI Overviews, AI Mode and Gemini had fewer than 10,000 views, according to Profound research covered by Search Engine Land on Dec 14. The median time from publishing to a first observed citation was 7.8 days in AI Mode and 15.2 days in AI Overviews. The research covers US, English-language prompts, and Profound, which sells AI visibility software, didn't disclose how many videos it analyzed.",
+  "why": "A small channel doesn't rule you out of Google's AI answers. The study doesn't show that low-view videos are more likely to be cited, and organizations' own channels earned only about a quarter of the citations, so treat video as a test.",
+  "doThis": "Record one longer video that answers a question customers ask you often, and use that question in the title. Search the same question in AI Mode two weeks and four weeks after you publish, and note which videos Google cites.",
+  "source": "Search Engine Land",
+  "url": "https://searchengineland.com/youtube-videos-cited-google-ai-views-report-504290"
+}
