@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-16",
+  "heat": "hot",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Google's December core update has been running since Dec 2",
+  "dek": "Google posted on Dec 16 that its December 2026 core update began rolling out on Dec 2, two weeks before it told anyone. It covers every location and language, and Google says the rollout may take up to three weeks, which points to about Dec 23. The December spam update ran inside the same window, on Dec 8 and 9.",
+  "why": "If your Google traffic moved in the first half of December, a core update was already in play. With the spam update overlapping it, a change around Dec 8 or 9 may be hard to pin on one or the other.",
+  "doThis": "Mark Dec 2 as the start date in your Search Console or traffic report this week, and hold off on big page rewrites. Google suggests waiting at least a week after the update finishes before you compare the numbers.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/"
+}
