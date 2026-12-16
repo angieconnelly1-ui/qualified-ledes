@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-16",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Bing opens a temporary AI setting for sites with NoArchive or NoCache tags",
+  "dek": "On Dec 15, Bing Webmaster Tools added Temporary AI preferences for sites where Bing had detected NoArchive or NoCache tags by that date. Owners choose how Bing's AI answers may use their content: Allow, DisallowExtended or Disallow. You get one change within 24 hours, and then the choice locks. Bing says to leave the old tags in place until at least March 1, 2027.",
+  "why": "An old plugin or a past web vendor may have added one of these tags without you knowing. Regular Bing search eligibility stays the same, but choosing Disallow keeps your content out of Bing's AI answers.",
+  "doThis": "View the source of your homepage and one service page and search for \"noarchive\" and \"nocache\". If either turns up, decide whether you want to appear in Bing's AI answers before you open Configuration, Temporary AI preferences.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html"
+}
