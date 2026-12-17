@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-17",
+  "heat": "cold",
+  "topic": "ads",
+  "audience": "both",
+  "headline": "Merchant Center shipping tables now hold 50 rows and 50 columns",
+  "dek": "Google raised the size limit on the advanced shipping cost table in Merchant Center to 50 rows and 50 columns, Search Engine Roundtable reported on Dec 17. An archived copy of the help page from Nov 18 listed 25 rows and 10 columns. Each table still handles two dimensions, such as weight and price, and Google points stores that need more to its Merchant API.",
+  "why": "Stores that squeezed their shipping rates into broad bands to fit the old table can now enter finer ones. A rate in Google that sits closer to the one at checkout leaves less room for a surprise at the end of an order.",
+  "doThis": "If you sell physical products through Google, compare five recent orders with the rates in your Merchant Center shipping table. Where the two don't match, split that weight or price band into smaller ones.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html"
+}
