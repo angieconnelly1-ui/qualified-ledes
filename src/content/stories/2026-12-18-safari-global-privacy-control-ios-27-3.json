@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "heat": "warm",
+  "topic": "privacy",
+  "audience": "both",
+  "headline": "Safari can now tell your website not to sell a visitor's data",
+  "dek": "iOS 27.3, released this week, adds a Global Privacy Control setting to Safari that asks every site a person visits not to sell or share their data. It's also in the 27.3 updates for iPad, Mac and Vision Pro, and it's off by default. Apple warns that some websites might not work correctly with it on.",
+  "why": "More of your visitors may start sending this signal, and Apple says some places legally require certain businesses to honor it. How many people will turn it on is unknown.",
+  "doThis": "On an iPhone with iOS 27.3, go to Settings, Apps, Safari, Advanced and turn on Use Global Privacy Control. Then visit your own site, check that your cookie banner registers the opt-out, and test a form and checkout.",
+  "source": "9to5Mac",
+  "url": "https://9to5mac.com/2026/12/17/ios-27-3-has-hidden-new-privacy-feature-heres-how-to-enable-it/",
+  "featured": false
+}
