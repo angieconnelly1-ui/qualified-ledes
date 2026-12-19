@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "heat": "hot",
+  "topic": "ads",
+  "audience": "both",
+  "headline": "Some Google Shopping campaigns will accept a lower return from Jan 18",
+  "dek": "On January 18, 2027, Shopping campaigns in a Google Ads portfolio bid strategy will inherit that strategy's Smart Bidding Exploration settings, including its ROAS (return on ad spend) tolerance. In the example given, a 200% target with a 10% tolerance becomes an effective 180%. Shopping campaigns on standard bid strategies aren't affected, according to an email Google sent to advertisers.",
+  "why": "If your account has this setup, your January return could dip without anyone editing a campaign. Search Engine Land notes that traffic, costs and conversions may shift too.",
+  "doThis": "In Google Ads, check whether any Shopping campaign sits in a portfolio bid strategy with Smart Bidding Exploration turned on. If one does, decide before January 18 whether to accept the tolerance, move Shopping to another strategy, or turn the setting off, which also changes Search campaigns on that strategy.",
+  "source": "Search Engine Land",
+  "url": "https://searchengineland.com/google-expands-smart-bidding-exploration-to-shopping-campaigns-504597",
+  "featured": false
+}
