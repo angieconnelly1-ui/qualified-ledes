@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-19",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Meta's Muse agent books and asks for quotes more than it buys, Microsoft says",
+  "dek": "Microsoft Clarity, a free website analytics tool, can now show visits from Meta's Muse AI agent when the agent identifies itself. Microsoft compared more than 10 million Muse sessions from November 27 to December 3 with similar human sessions on the same sites. Muse sessions had 78% more appointment bookings and 72% more quote requests, with 85% fewer purchases.",
+  "why": "Service businesses may see AI agents in their booking and quote forms before shops see them at checkout. Microsoft gave percentages without the underlying counts, and a person may have taken over in some of those sessions.",
+  "doThis": "If you already use Clarity, open Dashboards, then AI Visibility, then Agent Activity, and look for Meta. Watch a recording or two to see whether the agent got through your booking or quote form.",
+  "source": "Microsoft Clarity",
+  "url": "https://clarity.microsoft.com/blog/clarity-muse-agent-detection/"
+}
