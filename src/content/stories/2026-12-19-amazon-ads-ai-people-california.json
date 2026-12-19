@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-19",
+  "heat": "warm",
+  "topic": "ads",
+  "audience": "both",
+  "headline": "Amazon sellers have a box to check when an ad uses an AI-generated person",
+  "dek": "Amazon has updated its ad disclosure page to add California, whose rule on AI-generated people and voices starts January 1. New York's has applied since June 9. PPC Land reports that Amazon labels ads made with its own AI tools. If you made the ad elsewhere, or edited an Amazon-made one and uploaded it again, you have to select the disclosure option yourself.",
+  "why": "The upload option now asks about any AI-generated person or voice a customer might think is real, so a voiceover can count. PPC Land lists penalties of up to $2,500 per violation in California, and $1,000 for a first violation in New York.",
+  "doThis": "Before January 1, go through the Amazon ads you made in outside tools and note any with an AI model, spokesperson or voiceover. Select the disclosure option on each of those assets.",
+  "source": "PPC Land",
+  "url": "https://ppc.land/amazon-ads-with-ai-made-people-need-a-california-label-from-january-1"
+}
