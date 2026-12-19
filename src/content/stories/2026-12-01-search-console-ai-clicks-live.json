@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-01",
+  "heat": "hot",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Search Console now shows clicks from AI Overviews and AI Mode",
+  "dek": "Google said on Dec 1 that its generative AI performance reports in Search Console are starting to show clicks and click-through rate alongside impressions, for sites worldwide. Since the reports launched in September they showed impressions only. Over the coming weeks Google is also adding query groups, which bundle similar AI searches into topics because individual queries are not shown, plus a rough impression share by group for groups with more than 100 impressions.",
+  "why": "This is the first direct look Google has given site owners at whether AI Overviews and AI Mode send visits. Google says half of sites with daily AI impressions see a higher click-through rate there than in Search overall, which is Google's own figure and worth checking against your numbers.",
+  "doThis": "Open Search Console this week, go to the Generative AI performance report, and write down your AI clicks and click-through rate for the last 28 days next to your overall Search numbers so you have a starting point.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html",
+  "featured": false
+}
