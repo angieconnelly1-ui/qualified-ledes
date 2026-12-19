@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-06",
+  "heat": "cold",
+  "topic": "ai",
+  "audience": "trade",
+  "headline": "Paying Google AI subscribers can now pick Gemini 4 Neon in AI Mode",
+  "dek": "On Dec 4, Google opened Gemini 4 Neon inside Search AI Mode for Google AI Pro and Ultra subscribers worldwide, Android Headlines reported on Dec 5. Subscribers choose it from the plus button in Google Search, which switches the search into AI Mode. AI Mode still defaults to Gemini 4 Hydrogen, and Neon sits beside Gemini 4 Carbon in the model menu. Search VP Robby Stein described Neon as fast help on multi-step questions with fresh information and links to the web.",
+  "why": "AI Mode answers can now come from several models depending on what a searcher pays for, so the same question may cite different sources for different people. Google has said nothing about how Neon picks or links to sites.",
+  "doThis": "When you spot-check how AI Mode describes your business or a client's, note which model was selected in the menu so you can compare results fairly over time.",
+  "source": "Android Headlines",
+  "url": "https://www.androidheadlines.com/2026/12/gemini-4-neon-google-search-ai-mode-subscribers.html"
+}
