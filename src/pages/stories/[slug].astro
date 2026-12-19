@@ -6,6 +6,9 @@ import { getStories, formatDate } from '../../data/stories';
 import { topicLabel, audienceLabel, heatInfo, TOPICS, topicUrl } from '../../data/taxonomy';
 import { SITE, helpLink } from '../../data/site';
 import { getGuides } from '../../data/guides';
+import { EXTERNAL_GUIDES } from '../../data/guides';
+import { relatedStories } from '../../data/related';
+import { getCollection } from 'astro:content';
 
 export async function getStaticPaths() {
   const all = await getStories();
@@ -14,7 +17,11 @@ export async function getStaticPaths() {
 const { story } = Astro.props;
 const d = story.data;
 const all = await getStories();
-const related = all.filter((s) => s.id !== story.id && s.data.topic === d.topic).slice(0, 3);
+const picks = relatedStories(all).get(story.id) ?? [];
+const related = picks.slice(0, 3);
+const more = picks.slice(3);
+const external = EXTERNAL_GUIDES[d.topic];
+const roundup = (await getCollection('roundups')).find((r) => !r.data.draft && r.data.picks.includes(story.id));
 const guide = (await getGuides()).find((g) => g.data.topic === d.topic);
 const url = new URL(`/stories/${story.id}/`, Astro.site).href;
 const topic = TOPICS.find((t) => t.id === d.topic)!;
@@ -91,6 +98,7 @@ const crumbs = {
           <a class="tool-btn" style="text-decoration:none" data-share-linkedin href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`} target="_blank" rel="noopener">Share on LinkedIn</a>
         </div>
         <p style="margin:0;font-size:16px">Source: <a href={d.url} rel="noopener" target="_blank" data-source-link={story.id} data-source-name={d.source} data-link-location="story_page">{d.source}</a>. Summary written by {SITE.name}; read the original for the full story.</p>
+        {roundup && <p style="margin:0;font-size:16px">Picked for the weekly roundup: <a href={`/roundups/${roundup.id}/`}>{roundup.data.title}</a>.</p>}
         <p style="margin:0;font-size:14px;color:var(--muted)">By <a href="/about/#angie">{SITE.author}</a>.</p>
       </article>
 
@@ -102,6 +110,14 @@ const crumbs = {
         </section>
       )}
 
+      {!guide && external && (
+        <section class="panel" style="display:flex;flex-direction:column;gap:6px">
+          <span class="label">Go deeper</span>
+          <a class="display" style="font-size:24px;text-decoration:none" href={external.url}>{external.title}</a>
+          <p style="margin:0;font-size:15px">{external.description}</p>
+        </section>
+      )}
+
       <section class="panel" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
         <p style="margin:0;font-size:16px;flex:1 1 320px"><strong>Want help with this?</strong> Get a free Google and AI visibility check for your business or nonprofit.</p>
         <a class="btn btn-hot" href={helpLink('story', story.id)} rel="noopener" data-free-check="story">Get the free check</a>
@@ -109,8 +125,16 @@ const crumbs = {
 
       {related.length > 0 && (
         <section aria-labelledby="related-h" style="display:flex;flex-direction:column;gap:16px">
-          <h2 id="related-h" class="day-head display">More on {topicLabel(d.topic)}</h2>
+          <h2 id="related-h" class="day-head display">Related ledes</h2>
           <div class="grid">{related.map((s) => <StoryCard story={s} />)}</div>
+          {more.length > 0 && (
+            <div class="panel">
+              <span class="label">More like this</span>
+              <ul style="margin:8px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:17px">
+                {more.map((s) => <li><a href={`/stories/${s.id}/`}>{s.data.headline}</a></li>)}
+              </ul>
+            </div>
+          )}
           <a href={topicUrl(d.topic)}>All {topicLabel(d.topic)} ledes</a>
         </section>
       )}
