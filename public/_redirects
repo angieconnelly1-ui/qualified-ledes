@@ -8,3 +8,7 @@
 /topics/privacy/     /topics/privacy-consent/                   301
 /topics/rva/         /topics/richmond-virginia-business/        301
 /topics/offers/      /topics/freelance-agency-pricing/          301
+
+# The Ad Grants guide now lives on angieconnelly.com, so the two sites don't compete (Dec 2026)
+/guides/google-ad-grants-explained/  https://angieconnelly.com/insights/google-ad-grants-for-nonprofits  301!
+/guides/google-ad-grants-explained   https://angieconnelly.com/insights/google-ad-grants-for-nonprofits  301!

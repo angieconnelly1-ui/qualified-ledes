@@ -6,6 +6,7 @@ topic: nonprofit
 audience: main
 published: "2026-11-22"
 updated: "2026-11-28"
+draft: true
 answer: "Google Ad Grants gives eligible nonprofits up to $10,000 a month in free Google search ads. To qualify, you need valid charity status, a verified Google for Nonprofits account and a website that meets Google's quality policy. To keep the grant, the account has to hold a 5% click-through rate, report at least one conversion a month and follow the keyword and structure rules."
 faq:
   - q: "Who is eligible for Google Ad Grants?"

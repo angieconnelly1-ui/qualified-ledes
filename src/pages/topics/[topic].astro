@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import StoryFeed from '../../components/StoryFeed.astro';
 import GuideCard from '../../components/GuideCard.astro';
-import { getGuides } from '../../data/guides';
+import { getGuides, EXTERNAL_GUIDES } from '../../data/guides';
 import Sidebar from '../../components/Sidebar.astro';
 import { TOPICS } from '../../data/taxonomy';
 import { getStories } from '../../data/stories';
@@ -13,6 +13,7 @@ export function getStaticPaths() {
 const { topic } = Astro.props;
 const stories = (await getStories()).filter((s) => s.data.topic === topic.id);
 const guides = (await getGuides()).filter((g) => g.data.topic === topic.id);
+const external = EXTERNAL_GUIDES[topic.id];
 const pageUrl = new URL(`/topics/${topic.slug}/`, Astro.site).href;
 const jsonLd = [
   {
@@ -55,6 +56,13 @@ const jsonLd = [
         <section aria-labelledby="guides-h" style="display:flex;flex-direction:column;gap:16px">
           <h2 id="guides-h" class="day-head display">Start here: {topic.label} guides</h2>
           <div class="grid">{guides.map((g) => <GuideCard guide={g} />)}</div>
+        </section>
+      )}
+      {external && (
+        <section class="panel" style="display:flex;flex-direction:column;gap:6px">
+          <span class="label">Start here</span>
+          <a class="display" style="font-size:24px;text-decoration:none" href={external.url}>{external.title}</a>
+          <p style="margin:0;font-size:15px">{external.description}</p>
         </section>
       )}
       <h2 class="day-head display" style="margin-top:8px">Latest {topic.label} news</h2>

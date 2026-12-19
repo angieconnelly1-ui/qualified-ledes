@@ -7,6 +7,7 @@
   "dek": "Google says the December 2026 core update was complete as of Dec 18. Search Engine Roundtable puts the finish at 5:09 am Eastern, 16 days after the Dec 2 start. Google had allowed up to three weeks.",
   "why": "You now have both dates you need to check whether the update moved your Google traffic. The timing muddies it, because the week before the update included Thanksgiving and the week after includes Christmas.",
   "doThis": "On or after Dec 28, compare Dec 19 to 25 with Nov 25 to Dec 1 in Search Console. Then look at the same holiday weeks last year before you blame the update for a drop.",
+  "take": "If your traffic moved this month, I'd resist rewriting everything over the holidays. Write down which pages moved, then look again in January with a full normal week to compare.",
   "source": "Search Engine Roundtable",
   "url": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html"
 }

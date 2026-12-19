@@ -15,7 +15,7 @@
 - Story pages live at https://qualifiedledes.com/stories/<slug>/ and each one links its original source
 
 ## Guides
-- [Google Ad Grants explained](https://qualifiedledes.com/guides/google-ad-grants-explained/)
+- [Google Ad Grants explained](https://angieconnelly.com/insights/google-ad-grants-for-nonprofits)
 - [Google Business Profile suspended: what to do](https://qualifiedledes.com/guides/google-business-profile-suspended/)
 - [ChatGPT for small business](https://qualifiedledes.com/guides/chatgpt-for-small-business/)
 - [All guides](https://qualifiedledes.com/guides/)
