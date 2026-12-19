@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-02",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "trade",
+  "headline": "AI answers drew less than half the click rate of web results in a 10-site check",
+  "dek": "Consultant Nati Elimelech compared Search Console's new AI click data with web search across 10 sites, from news publishers to small businesses, for Oct 30 to Nov 28. AI Overviews and AI Mode averaged a 2.7% click-through rate against 7.1% for web search, and no site topped about 3.3%, Search Engine Journal reported Dec 1. The sample is small and the window includes a Nov 9 to 11 logging error. Google says half of sites with AI impressions get a higher click-through rate from those features.",
+  "why": "AI impressions in client reports may climb while clicks stay low, and a rough benchmark helps you read that calmly. Google counts sites while Elimelech weighted by impressions, so both figures can hold at once.",
+  "doThis": "Pull 30 days of AI and web click-through rates from Search Console for your site or each client, and note where you land against the 2.7% average before judging any AI visibility work.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/",
+  "featured": false
+}
