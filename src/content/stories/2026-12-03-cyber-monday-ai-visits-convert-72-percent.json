@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-03",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Visits from AI tools converted 72% better on Cyber Monday, Adobe says",
+  "dek": "Adobe Analytics data on US retail sites shows visits referred by AI tools on Cyber Monday 2026 converted 72% better than all other traffic and brought 103% more revenue per visit, up from 17% and 35% in 2025. AI-referred traffic grew 91% year over year, slower than last year's 670%. Adobe did not share AI's share of total visits or name the AI tools it tracked, and it sells a product for monitoring brand visibility in AI answers.",
+  "why": "AI referrals are still a small slice of traffic for most shops, so they are easy to ignore in a channel report. These numbers suggest judging them by what they convert, while keeping in mind they come from large retailers and a vendor with a stake in the answer.",
+  "doThis": "In GA4, create a custom channel group that catches referrals from chatgpt.com, perplexity.ai, gemini.google.com and copilot.microsoft.com, then compare its December conversion rate with organic search.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/cyber-monday-ai-visits-converted-better-than-other-traffic/599983/"
+}

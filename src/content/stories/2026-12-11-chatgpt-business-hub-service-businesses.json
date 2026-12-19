@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-11",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "main",
+  "headline": "ChatGPT's Business Hub now takes service businesses, with four ways to verify",
+  "dek": "OpenAI's help page for setting up a business on ChatGPT now says \"Eligible businesses\" where it used to limit the Business Hub to ecommerce and online services, Search Engine Roundtable reported on Dec 11. The page also dropped a line saying new local listings were generally unavailable, and SEO Ethan Lazuk posted on Dec 10 that service businesses could get in. Ownership is verified with a DNS TXT record, a meta tag on the homepage, an uploaded HTML file or, where offered, a Cloudflare connection.",
+  "why": "Local and service businesses were mostly shut out of the hub until now, so this is the first real chance for a plumber or a nonprofit with a storefront to control the basics ChatGPT shows about it. The eligibility change comes from a reporter comparing versions of the help page, and OpenAI has not announced it.",
+  "doThis": "If you run a service business, try claiming your listing in ChatGPT this week, and if you are not the person who manages your domain, ask whoever does to add the TXT record or meta tag ChatGPT gives you.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html"
+}

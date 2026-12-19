@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-02",
+  "heat": "hot",
+  "topic": "privacy",
+  "audience": "both",
+  "headline": "Lawsuit says Betterment's ad tags kept running after visitors clicked Reject All",
+  "dek": "A proposed class action filed Nov 30 in federal court in New York alleges Betterment's website sent visitor data to Meta, TikTok, Pinterest and Google as soon as a page loaded, before anyone could use the cookie banner. It also claims Google Ads and DoubleClick kept running after visitors clicked Reject All. The suit cites the federal Wiretap Act and the California Invasion of Privacy Act. These are allegations, and Betterment had not filed a response as of Dec 1.",
+  "why": "The same law firm filed similar suits against AccuWeather and Royal Caribbean in mid-November, so a banner that fails to stop ad tags is becoming a repeat target.",
+  "doThis": "Open your site in a private window, click Reject All, reload, and check the Network tab in your browser's developer tools for requests to Meta, TikTok, Pinterest or Google ad domains. If any still fire, ask whoever set up your consent tool to fix it.",
+  "source": "PPC Land",
+  "url": "https://ppc.land/betterment-faces-lawsuit-claiming-it-tracked-visitors-who-rejected-cookies/",
+  "featured": false
+}

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-01",
+  "heat": "warm",
+  "topic": "web",
+  "audience": "trade",
+  "headline": "One test finds Googlebot stops at 249 files per page",
+  "dek": "SEO Franz Enzenhofer reported that Google loads at most 249 resources per render, counting stylesheets, scripts, images, fonts and API calls but not the HTML itself. In his test page, a script placed after 250 images was never loaded, and his server logs matched on every run, Search Engine Roundtable reported Nov 30. Google has not documented a limit, and this is one person's testing.",
+  "why": "Image-heavy galleries and plugin-heavy template sites could have scripts, and the content they load, that Google never sees. Whether the cap sits in Googlebot or only in Google's testing tools is still unclear.",
+  "doThis": "Run URL Inspection on your heaviest page, such as a gallery or menu, view the tested page's resources, and look for any listed as couldn't be loaded.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/googlebot-250-files-per-page-42633.html",
+  "featured": false
+}

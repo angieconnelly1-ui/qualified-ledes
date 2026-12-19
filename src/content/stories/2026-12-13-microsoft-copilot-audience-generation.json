@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-13",
+  "heat": "warm",
+  "topic": "ads",
+  "audience": "trade",
+  "headline": "Microsoft's Copilot audience builder opens up, with a US pilot until January",
+  "dek": "Microsoft Advertising made Copilot audience generation generally available in Australia, Canada, India, Ireland, New Zealand, Scotland and the UK, PPC News Feed reported Dec 11. You describe the audience in plain language and Copilot suggests targeting you can edit or replace with manual settings. In the US, pilot sign-ups stay open until January, and for now it works only with Audience ads and not in sensitive categories such as health and wellness or gambling.",
+  "why": "Building audiences by hand is one of the slower parts of setting up a small Audience ads campaign, so a tool that drafts the targeting from a sentence could save setup time. Whether its suggestions beat a hand-built audience is still untested in public data.",
+  "doThis": "If you run Microsoft Audience ads in the US, ask your Microsoft rep or support about joining the pilot before January, then test one Copilot-built audience against your current manual audience on the same budget.",
+  "source": "PPC News Feed",
+  "url": "https://ppcnewsfeed.com/ppc-news/2026-12/microsoft-copilot-tool-generates-audiences/",
+  "featured": true
+}

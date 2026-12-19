@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-14",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "trade",
+  "headline": "Mueller says stacking public data and AI text on every page isn't useful programmatic SEO",
+  "dek": "In a LinkedIn comment covered Dec 14 by Search Engine Roundtable, Google's John Mueller agreed that programmatic content can be a sustainable strategy. He said it \"doesn't mean taking 3 public web databases instead of 2\" and then adding an LLM interpretation to every page. In July 2023 he described programmatic SEO as often a cover for spam.",
+  "why": "Templated city, service-area and comparison pages built from public data with an AI summary on top match the pattern he described. This came from a LinkedIn comment and Google's written guidance has not changed, though it shows how its search team looks at that approach.",
+  "doThis": "Open five of your templated pages and ask what each one offers beyond public data and generated text; merge or noindex the ones with nothing, and add something only you have (real pricing, photos, local job details) to the rest.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-programmatic-content-42749.html"
+}

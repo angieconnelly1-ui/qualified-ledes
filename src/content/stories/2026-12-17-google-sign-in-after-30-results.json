@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-17",
+  "heat": "hot",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Google now asks signed-out searchers to sign in after about 30 results",
+  "dek": "Since the evening of Dec 15 (ET), people who are signed out of Google have been getting a sign-in page when they try to go past page three. Rank trackers hit the same wall. AccuRanker and Keyword.com still check the top 30 but carry over old positions below that, while Semrush says its Position Tracking works as normal. Coverage through Dec 16 carried no explanation from Google, and it is not clear how long the limit will last.",
+  "why": "A keyword your report shows at 45 may be sitting on an old number, so a flat line or a sudden drop this month could come from the tool. Rankings inside the top 30 are still being checked.",
+  "doThis": "Ask whoever sends your SEO report how their tool handles positions 31 to 100 right now, and add a Dec 16 note to the December report. For keywords below 30, check average position in Search Console, which only covers searches where your site appeared.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/",
+  "featured": true
+}

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-15",
+  "heat": "hot",
+  "topic": "web",
+  "audience": "both",
+  "headline": "Google will start retouching small product photos on Jan 14",
+  "dek": "Google is emailing some Merchant Center merchants that automatic image improvements will turn on for their accounts on January 14, 2027, Search Engine Roundtable reported Dec 14. The tool tries to improve low-resolution photos without changing how the product looks. Photos must be at least 500 x 500 pixels to show across Google and YouTube, and any that still fall short need a manual fix by January 31.",
+  "why": "Shops with older or supplier-provided photos face two dates in January. Waiting means Google may alter images you haven't reviewed, and products with photos that stay too small could stop showing.",
+  "doThis": "In Merchant Center, go to Products, open the Automations tab and check whether image improvements is on or off. Then list your product photos under 500 x 500 pixels and replace your best sellers first. If you manage several accounts, check the setting in each one.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html",
+  "featured": true
+}

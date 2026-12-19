@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-16",
+  "heat": "warm",
+  "topic": "nonprofit",
+  "audience": "main",
+  "headline": "Stripe now puts your EIN and tax details on donation receipts",
+  "dek": "Stripe said Dec 15 that emailed payment receipts for verified US nonprofits now include a donation disclosure by default. It lists the organization's legal name and EIN, whether the gift is tax-deductible, and whether the donor got goods or services in return. A separate option that lets donors cover fees on one-time gifts is in private preview.",
+  "why": "Donors look for these details at tax time, and a small team may get fewer requests to resend a letter. Coverage depends on Stripe having verified your legal name and EIN and on how your account is categorized, so some nonprofits may not see it.",
+  "doThis": "In Stripe, open Settings, Business, Customer emails. Check that receipts for successful payments and the donation disclosure are both on, then make a small live gift and read the receipt, since test payments don't trigger automatic emails.",
+  "source": "Stripe",
+  "url": "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027"
+}

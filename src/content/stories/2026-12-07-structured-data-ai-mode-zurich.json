@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-07",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "trade",
+  "headline": "A Google slide says AI Mode answers from indexed schema data, not your raw markup",
+  "dek": "At Search Central Live in Zurich on Dec 4, a Google slide photographed and posted by Aleyda Solis called it a myth that AI Mode reads a page's raw JSON-LD when answering a question. The slide said Google filters schema markup into indexed entities that AI Overviews and AI Mode then use, and another slide listed exact sale prices, currencies and promo end dates as places structured data does better than AI extraction. The presenter was not named, and Google's public guide still says structured data is not required for its AI search features.",
+  "why": "For shops and service businesses whose prices, dates or hours change often, keeping markup accurate and matched to the visible page looks like the part that matters for AI answers.",
+  "doThis": "Run one product, event or service page through Google's Rich Results Test and fix any price, date or availability value that differs from what the page shows.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/"
+}

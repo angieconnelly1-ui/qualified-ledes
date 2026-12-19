@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-02",
+  "heat": "hot",
+  "topic": "ads",
+  "audience": "both",
+  "headline": "New PMax campaigns will pull images from your site by default starting Dec 4",
+  "dek": "Starting Dec 4, every new Performance Max campaign has landing page image extraction turned on by default, including in accounts where dynamic images were switched off, according to an Oct 21 Google Ads Developer Blog post reported by PPC Land. Existing campaigns keep their current settings. Google asks advertisers who use the feature to confirm they own the rights to the images on their landing pages.",
+  "why": "If your pages use stock photos, client logos or licensed images, Google could place them in ads on Search, YouTube, Display, Discover, Gmail and Maps without anyone choosing them.",
+  "doThis": "When you build a Performance Max campaign after Dec 4, check its image settings and opt out of image extraction unless you own every image on the landing page. If a tool or agency creates your campaigns through the API, ask them to add the opt-out to their setup.",
+  "source": "PPC Land",
+  "url": "https://ppc.land/google-turns-on-pmax-image-extraction-by-default-from-december-4/",
+  "featured": true
+}

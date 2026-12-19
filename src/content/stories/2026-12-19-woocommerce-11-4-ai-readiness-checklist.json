@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-19",
+  "heat": "warm",
+  "topic": "web",
+  "audience": "both",
+  "headline": "WooCommerce adds a free check for whether AI assistants can shop your store",
+  "dek": "WooCommerce 11.4, announced December 17, lets AI assistants search a store's catalog, build a cart and start a checkout. The shopper still pays on your site. New stores have AI shopping turned on at install, while existing stores keep their current setting. A new checklist tests whether assistants can find and understand your products, and puts the fixes affecting the most products first.",
+  "why": "The checklist looks at basics such as prices, images, brand names and barcodes, so it can turn up product data gaps worth fixing even if no assistant ever sends you an order.",
+  "doThis": "Update a staging copy of your store to version 11.4.1, which includes a database update, and open WooCommerce, then Settings, then AI tools. Run the checklist and fix the first item. If your store is brand new, decide whether you want AI shopping left on.",
+  "source": "WooCommerce",
+  "url": "https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-release-notes/"
+}

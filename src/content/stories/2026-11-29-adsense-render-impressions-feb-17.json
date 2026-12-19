@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-29",
+  "heat": "cold",
+  "topic": "web",
+  "audience": "both",
+  "headline": "AdSense and Ad Manager will count fewer display impressions from February 17",
+  "dek": "Starting February 17, 2027, Google Ad Manager and AdSense will count web, mobile web and CTV banner impressions when the ad begins to render instead of when it downloads, according to Google's November 16 release notes, which PPC Land reported on November 28. Google says publishers may see a decrease in total display impressions and gave no estimate of the size. Native, app and video formats already count at render.",
+  "why": "Small publishers, bloggers and nonprofits that run AdSense may see impression counts fall in February with no change in their traffic. Google's help page does not say whether earnings or CPMs will change, so the revenue effect is unknown for now.",
+  "doThis": "If your site runs AdSense or Ad Manager, mark February 17 in your reporting calendar and save a January baseline of impressions, RPM and earnings so you can tell a counting change from a real traffic drop.",
+  "source": "PPC Land",
+  "url": "https://ppc.land/google-ad-manager-drops-ads-that-never-load-from-counts-on-february-17/"
+}

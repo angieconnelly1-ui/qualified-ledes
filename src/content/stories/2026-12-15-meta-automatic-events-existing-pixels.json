@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-15",
+  "heat": "hot",
+  "topic": "ads",
+  "audience": "both",
+  "headline": "Meta is starting to turn on automatic events for existing Pixels",
+  "dek": "Advertisers reported on Dec 14 that Meta is sending notices that automatic events will switch on for their existing Pixels, according to Ads Uploader's running log of Meta changes. The feature uses AI to find actions such as purchases and add them as conversion events. Ads Uploader, citing Meta's Help Center, says existing Pixels get 30 days' notice and a chance to opt out. One notice described by the site Digiamenity showed a Jan 7, 2027 start.",
+  "why": "Your conversion counts could rise in January with no change in sales. Ads Uploader also says automatic purchase events carry no value or currency, so they can't tell you what a sale was worth.",
+  "doThis": "In Meta Events Manager, open your Pixel or dataset and look for an automatic events notice and its start date. If your purchase or lead events already work, opt out or check the Settings tab before that date. If you leave it on, write down the start date so you can read January's numbers correctly.",
+  "source": "Ads Uploader",
+  "url": "https://adsuploader.com/blog/meta-ads-updates"
+}

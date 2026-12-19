@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-09",
+  "heat": "warm",
+  "topic": "privacy",
+  "audience": "trade",
+  "headline": "Google Tag Manager can now fire tags by visitor country and region",
+  "dek": "Google added geographic variables to Tag Manager web containers in a release note dated Dec 8, PPC Land reported. Visitor Country and Visitor Region return codes such as US or US-CA, and a new Geographic Match variable returns true or false for chosen countries, regions or groups such as Europe. Google has not said how the location is found; analyst Simo Ahava described it as a best-guess IP lookup.",
+  "why": "Region rules for consent banners and tags used to need a separate geolocation service, and a built-in variable makes that simpler for small sites, with the caveat that IP location can be wrong for people on VPNs.",
+  "doThis": "If you use Tag Manager and show a consent banner only to some regions, open a test container this week, set up the Geographic Match variable for those regions, and compare it in Preview mode against whatever you use today before switching.",
+  "source": "PPC Land",
+  "url": "https://ppc.land/google-tag-manager-hands-tags-the-visitors-country-and-region/"
+}

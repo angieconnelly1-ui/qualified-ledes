@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-06",
+  "heat": "warm",
+  "topic": "ads",
+  "audience": "both",
+  "headline": "Google tests short product descriptions on Shopping ads in AI Mode",
+  "dek": "Some Shopping ads at the bottom of Google's AI Mode answers now show a short description line under the price, according to a Dec 1 Search Engine Watch report that PPC Land followed up on Dec 6. The example showed four sponsored seat cushion listings, each with a one-line description. Google has not commented, and the reports do not say which countries see it or whether the text comes from Google's AI or from the retailer's own product data.",
+  "why": "If Google pulls these lines from your product feed, a thin or keyword-stuffed description could become the sales pitch shoppers read in AI Mode. Nobody has confirmed that yet, so treat it as a likely input until Google says more.",
+  "doThis": "Open your top 10 products in Merchant Center and rewrite the first sentence of each description so it says plainly what the product is and who it is for, then add product highlights if you have not filled them in.",
+  "source": "PPC Land",
+  "url": "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/",
+  "featured": true
+}

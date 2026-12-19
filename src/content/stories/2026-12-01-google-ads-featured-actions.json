@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-01",
+  "heat": "hot",
+  "topic": "ads",
+  "audience": "both",
+  "headline": "Google Ads can now put a call or chat banner on your site by default",
+  "dek": "Google Ads published a help document on Dec 1 for featured actions, a banner shown at the top of your website when someone arrives from a Search ad in the Google Search app. The banner offers an action such as Call, WhatsApp or Request demo, picked automatically. It is on by default for campaigns that have a biddable call, message or lead form conversion and do not use website call tracking through the Google tag.",
+  "why": "Lead-gen advertisers may find a banner on their landing pages that they did not design, and calls or chats from it count toward conversions. Google has not said how widely it has rolled out.",
+  "doThis": "Go to Admin, then Account settings in Google Ads, and look for the Featured actions section so you can decide on purpose whether to keep each action on or turn it off.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-ads-featured-actions-42655.html",
+  "featured": false
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-16",
+  "heat": "warm",
+  "topic": "ads",
+  "audience": "trade",
+  "headline": "Google Ads adds filters to find campaigns running AI Max",
+  "dek": "Google Ads Liaison Ginny Marvin announced four AI Max updates rolling out this week, Search Engine Journal reported Dec 15. New filters find campaigns using AI Max or text customization, and links in the Search terms and Asset reports open the live landing page. A banner will recommend the Final URL suffix over a tracking template when Final URL expansion or page feeds are on. Text guidelines also take effect faster.",
+  "why": "Final URL expansion lets Google pick the landing page, and it is on by default when you opt into AI Max. Google's help page says a tracking template that isn't set up for those URLs can lead to a 404 error, which means a paid click on a broken page.",
+  "doThis": "Filter one account for AI Max campaigns and open the landing pages from the Search terms report. If a campaign has both a tracking template and Final URL expansion, test that the expanded URLs load.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/"
+}

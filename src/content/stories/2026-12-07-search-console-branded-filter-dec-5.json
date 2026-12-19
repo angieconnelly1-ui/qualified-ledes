@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-07",
+  "heat": "hot",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Search Console's branded filter may show lower numbers after a Dec 5 change",
+  "dek": "Google updated its Search Console data notes to say it made precision improvements to how branded queries are classified, starting Dec 5, 2026. Filtering performance reports to branded queries may now show fewer clicks and impressions than before. Google says the change is internal to Search Console and doesn't affect Search, and Barry Schwartz reported on Dec 7 that he had not yet seen an annotation in the report itself.",
+  "why": "If you report branded and non-branded traffic separately, a dip in branded clicks around Dec 5 may come from the reclassification rather than from fewer people searching for your name. Some of those queries likely moved into the non-branded bucket, though Google has not said how many.",
+  "doThis": "Add a note at Dec 5 in your SEO report or dashboard, and compare branded and non-branded totals before and after that date with the change in mind before drawing conclusions.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html"
+}
