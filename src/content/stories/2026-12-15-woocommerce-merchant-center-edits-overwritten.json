@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-15",
+  "heat": "warm",
+  "topic": "web",
+  "audience": "both",
+  "headline": "WooCommerce sync can overwrite edits you make in Merchant Center",
+  "dek": "Google expanded its help page on connecting Merchant Center to third-party apps, Search Engine Roundtable reported Dec 15. For stores using the WooCommerce connection, the sync runs one way, from WooCommerce to Merchant Center. Manual edits made in Merchant Center can be overwritten at the next sync, and changes made in WooCommerce usually appear within 24 to 48 hours.",
+  "why": "A price or title you fix in Merchant Center during a busy sale week may revert without you noticing. The lag also matters for short promotions, since a same-day price change may not reach Google in time.",
+  "doThis": "Compare your five best sellers in WooCommerce and Merchant Center. If a title, price or photo differs, correct it in WooCommerce and check Merchant Center again in two days. Schedule your next sale price at least 48 hours before you plan to advertise it.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-updates-connect-merchant-center-42758.html"
+}
