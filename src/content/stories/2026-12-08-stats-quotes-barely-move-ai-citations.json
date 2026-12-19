@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-08",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Adding stats and quotes barely moved AI citations in a NeurIPS study",
+  "dek": "Researchers at Virginia Tech and Zhejiang University tested common GEO edits in a simulated AI search engine built on GPT-4.1-mini. Unedited pages were cited on about 57% of questions, and adding statistics, quotes or source citations raised that only to 59 to 61%, while a method that compared each page with the page that did get cited reached about 80%. The study was selected for NeurIPS 2026, and the authors say testing on commercial AI engines is still future work.",
+  "why": "About two-thirds of the uncited pages had a mismatch with the question's intent or missing context, which points to fixing what a page answers before adding decoration to it.",
+  "doThis": "Pick one question you want to be cited for, ask an AI tool, open the page it cites, and write down what that page answers that yours does not. Fix that gap first, then check again in two weeks.",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/"
+}
