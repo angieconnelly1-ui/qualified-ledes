@@ -6,6 +6,7 @@ topic: local
 audience: main
 published: "2026-11-22"
 updated: "2026-11-22"
+draft: true
 answer: "Fix whatever breaks Google's guidelines first, gather documents that match your business name and address, then submit one careful appeal through Google's Business Profile appeals tool. Do not create a new profile for the same business while you wait."
 faq:
   - q: "How many times can I appeal?"
