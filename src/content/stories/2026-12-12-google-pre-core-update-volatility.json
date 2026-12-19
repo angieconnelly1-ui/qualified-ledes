@@ -3,10 +3,11 @@
   "heat": "cold",
   "topic": "ai",
   "audience": "both",
-  "headline": "Google rankings are swinging before the December core update starts",
-  "dek": "Search Engine Roundtable reported Dec 11 that many rank tracking tools, including Semrush, Mozcast and Sistrix, showed heavy volatility between Dec 8 and Dec 11. Google's December spam update ran Dec 8 to 9, and the December core update Google preannounced had not started. As of Dec 11, Google had posted nothing about the core update, so the cause of the swings is unconfirmed.",
-  "why": "A traffic drop this week has no confirmed cause yet. Guessing wrong can send you rewriting pages that were fine, especially with a core update still to come before the end of the year.",
-  "doThis": "If your Search Console clicks moved this week, mark Dec 8 to 11 in your report and hold off on major page rewrites until Google starts and finishes the December core update. Check Google's Search Status Dashboard before you decide.",
+  "headline": "Google rankings swung from Dec 8 to 11 while the core update was rolling out",
+  "dek": "Search Engine Roundtable reported Dec 11 that many rank tracking tools, including Semrush, Mozcast and Sistrix, showed heavy volatility between Dec 8 and Dec 11. Google's December spam update ran Dec 8 to 9. Correction, Dec 19: this story first said the December core update had not started. Google said on Dec 16 that it began Dec 2, so it was already running during these swings.",
+  "why": "Two Google updates overlapped that week, and Google has not tied the swings to either one. Guessing wrong can send you rewriting pages that were fine.",
+  "doThis": "If your Search Console clicks moved that week, mark Dec 2 to 18 for the core update and Dec 8 to 9 for the spam update in your report. Hold off on major page rewrites until you can compare full weeks, on or after Dec 28.",
   "source": "Search Engine Roundtable",
-  "url": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html"
+  "url": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html",
+  "updated": "2026-12-19"
 }

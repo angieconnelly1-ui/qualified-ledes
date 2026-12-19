@@ -4,10 +4,11 @@
   "topic": "local",
   "audience": "both",
   "headline": "Google's December spam update finished in about 28 hours",
-  "dek": "Google's December 2026 spam update started around 3:29 a.m. ET on Dec 8 and was marked complete at about 7:43 a.m. ET on Dec 9. Google's status dashboard had said it could take up to a week. It was Google's fifth spam update of 2026, and the December core update Google announced on Nov 24 had not started as of Dec 9.",
-  "why": "Any ranking or traffic drop that began Dec 8 or 9 now has a short, clean window to check before the core update muddies December data. Google says recovery from spam-related drops can take months, so it helps to know early which update hit you.",
-  "doThis": "In Search Console, compare your clicks for Dec 1 to 7 with Dec 10 to 16, and if you dipped, review the pages against Google's spam policies before the core update starts.",
+  "dek": "Google's December 2026 spam update started around 3:29 a.m. ET on Dec 8 and was marked complete at about 7:43 a.m. ET on Dec 9. Google's status dashboard had said it could take up to a week. It was Google's fifth spam update of 2026. Correction, Dec 19: this story first said the December core update had not started as of Dec 9. Google said on Dec 16 that it began Dec 2.",
+  "why": "The spam update ran entirely inside the core update, which finished Dec 18. A drop that began Dec 8 or 9 is hard to pin on one or the other. Google says recovery from spam-related drops can take months.",
+  "doThis": "If your clicks dipped on Dec 8 or 9, review the affected pages against Google's spam policies. For the wider before and after, wait until Dec 28 and compare Dec 19 to 25 with Nov 25 to Dec 1 in Search Console, keeping the holidays in mind.",
   "source": "Search Engine Roundtable",
   "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
-  "featured": true
+  "featured": true,
+  "updated": "2026-12-19"
 }
