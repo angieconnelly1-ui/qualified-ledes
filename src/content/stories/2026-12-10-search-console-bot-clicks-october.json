@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-10",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "both",
+  "headline": "Search Console click spikes since Oct 31 may be bots, one tool maker's data suggests",
+  "dek": "SEO tool maker Morningscore compared Search Console with its analytics and found 28 pages where Search Console reported 2,106 clicks while analytics logged 95 visits. The mismatch started around Oct 31, 2026, mostly on competitor-comparison, free tool and course pages, while its other pages matched within 1%. Google has not commented, and Search Engine Roundtable notes Google said in 2021 that Search Console does not filter all bot traffic.",
+  "why": "A sudden jump in clicks since November could make a page look like it is winning when people are not arriving. This is one company's data, so treat it as a lead to check against your own numbers.",
+  "doThis": "Pick your five pages with the biggest Search Console click gains since Oct 31 and compare those clicks with organic sessions in your analytics for the same dates before you report the gains to anyone.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html"
+}

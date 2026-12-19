@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-10",
+  "heat": "hot",
+  "topic": "ads",
+  "audience": "both",
+  "headline": "Google fixed a bug that hid calls from location ads in Google Ads reports",
+  "dek": "For several months, calls from Google Ads location ads tied to a Google Business Profile skipped Google forwarding numbers, so they never showed in the Call Details report or in Calls from ads conversions. An advertiser first flagged it on July 7, and Google support told him this week it was a global issue on Google's end that has now been fixed. Search Engine Roundtable reports the missing call data appears to be lost for good, and the advertiser says some profile calls still were not tracked in his later tests.",
+  "why": "If your location ads looked like they stopped producing calls since summer, the drop may be a reporting gap. Smart Bidding also had fewer call conversions to learn from during those months.",
+  "doThis": "Add a note in Google Ads and in your reporting covering July through this week, then place a test call from a location ad and confirm it shows in the Call Details report within a day or two.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html"
+}
