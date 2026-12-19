@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-09",
+  "heat": "warm",
+  "topic": "ai",
+  "audience": "trade",
+  "headline": "Search Console's API now returns AI Overviews and AI Mode clicks",
+  "dek": "Google added generative AI performance data to the Search Console API on Dec 9, Search Engine Roundtable reported. A new optional scope setting returns clicks, impressions and CTR from AI Overviews, AI Mode and AI features in Discover, with history back to May 18, 2026. The API leaves out average position and query-level detail, and the same update lets you pull data for verified YouTube, Instagram, TikTok and X profiles.",
+  "why": "Agencies can now put AI clicks into the same automated client reports as regular search data, though the missing query detail means you will see the volume of AI traffic and still have to guess which questions drove it.",
+  "doThis": "If you build client reports from the Search Console API or a connector that uses it, ask your developer or tool vendor when they will add the AI scope, and plan a monthly AI clicks line in each report starting from May 18.",
+  "source": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html"
+}
